@@ -36,4 +36,145 @@
             box-shadow: 0 8px 20px rgba(158, 107, 118, 0.14);
         }
         .subtitulo {
-            
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.8rem;
+            color: var(--rosa-oscuro);
+            font-weight: 600;
+            margin-top: 14px;
+        }
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3.6rem;
+            color: var(--rosa-oscuro);
+            font-weight: normal;
+            line-height: 1.1;
+        }
+        .card {
+            background-color: var(--fondo-crema);
+            border: 1px solid rgba(216, 167, 177, 0.45);
+            border-radius: 15px;
+            padding: 20px 16px;
+            margin: 18px 0;
+        }
+        .card h2 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.3rem;
+            color: var(--rosa-oscuro);
+            font-weight: normal;
+            margin-bottom: 6px;
+        }
+        .countdown {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 8px;
+            margin: 14px 0 22px;
+        }
+        .caja {
+            background: #fff;
+            border: 1px solid var(--palo-rosa);
+            border-radius: 10px;
+            padding: 10px 6px;
+        }
+        .num { font-size: 1.35rem; font-weight: 600; color: var(--rosa-oscuro); display: block; }
+        .lbl { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 1px; }
+        .btn {
+            display: inline-block;
+            background-color: var(--rosa-oscuro);
+            color: #fff;
+            text-decoration: none;
+            padding: 11px 24px;
+            border-radius: 30px;
+            font-size: 0.82rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+        .btn-wa { background-color: #25d366; }
+        .spotify-container { margin: 18px 0; border-radius: 12px; overflow: hidden; }
+        .direccion { font-size: 0.88rem; color: #66585c; margin-top: 4px; }
+    </style>
+</head>
+<body>
+    <div class="contenedor">
+        <p class="subtitulo">Mis XV Años</p>
+        <h1>Kimberly Michelle</h1>
+
+        <!-- Imagen 1 -->
+        <img src="XV-MICHELLE_1.jpg" alt="Kimberly Michelle XV Años" class="foto-seccion">
+
+        <!-- Reproductor de Spotify -->
+        <div class="spotify-container">
+            <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/2nMeu6UenVvwUktBCpLMK9?utm_source=generator&theme=0" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+
+        <!-- Padres y padrinos -->
+        <div class="card">
+            <h2>Con la bendición de</h2>
+            <p class="subtitulo">Mis padres</p>
+            <p>Alberto Saavedra Águilar<br>Aracely Ortiz Apodaca</p>
+            <p class="subtitulo">Mis padrinos</p>
+            <p>Ricardo Sánchez Martínez<br>Silvia Sánchez Martínez</p>
+        </div>
+
+        <!-- Imagen 2 -->
+        <img src="XV-MICHELLE_2.jpg" alt="Sábado 30 de enero de 2027" class="foto-seccion">
+
+        <!-- Cuenta regresiva -->
+        <p class="subtitulo">Faltan para el gran día</p>
+        <div class="countdown" id="countdown">
+            <div class="caja"><span class="num" id="dias">00</span><span class="lbl">Días</span></div>
+            <div class="caja"><span class="num" id="horas">00</span><span class="lbl">Hrs</span></div>
+            <div class="caja"><span class="num" id="minutos">00</span><span class="lbl">Min</span></div>
+            <div class="caja"><span class="num" id="segundos">00</span><span class="lbl">Seg</span></div>
+        </div>
+
+        <!-- Imagen 3 -->
+        <img src="XV-MICHELLE_3.jpg" alt="Kimberly Michelle" class="foto-seccion">
+
+        <!-- Ceremonia -->
+        <div class="card">
+            <h2>Misa</h2>
+            <p><strong>17:45 hrs</strong></p>
+            <p><strong>Parroquia de la Divina Providencia</strong></p>
+            <p class="direccion">C. la Enramada 278, Benito Juárez,<br>Cdad Nezahualcóyotl, Edo Méx</p>
+            <a href="https://maps.app.goo.gl/9s9iekBupHFoG2Tm6" target="_blank" class="btn">Ver ubicación</a>
+        </div>
+
+        <!-- Recepción -->
+        <div class="card">
+            <h2>Recepción</h2>
+            <p><strong>Salón de Fiestas MIX</strong></p>
+            <p class="direccion">Chalco 112, Maravillas, Cdad. Nezahualcóyotl</p>
+            <a href="https://maps.app.goo.gl/9s9iekBupHFoG2Tm6" target="_blank" class="btn">Ver ubicación</a>
+        </div>
+
+        <!-- Imagen 4 -->
+        <img src="XV-MICHELLE_4.jpg" alt="Detalles del evento" class="foto-seccion">
+
+        <!-- Confirmación WhatsApp (cambia 5215500000000 por el número real) -->
+        <div class="card">
+            <h2>Confirma asistencia</h2>
+            <p>Tu presencia es mi mejor regalo.</p>
+            <a href="https://wa.me/5215500000000?text=Hola,%20confirmo%20mi%20asistencia%20a%20los%20XV%20a%C3%B1os%20de%20Kimberly%20Michelle" target="_blank" class="btn btn-wa">Confirmar por WhatsApp</a>
+        </div>
+    </div>
+
+    <script>
+        const fechaEvento = new Date("Jan 30, 2027 17:45:00").getTime();
+        const intervalo = setInterval(() => {
+            const distancia = fechaEvento - new Date().getTime();
+            if (distancia < 0) {
+                clearInterval(intervalo);
+                document.getElementById("countdown").innerHTML = "<p><strong>¡Hoy es el gran día!</strong></p>";
+                return;
+            }
+            document.getElementById("dias").innerText = String(Math.floor(distancia / 86400000)).padStart(2, '0');
+            document.getElementById("horas").innerText = String(Math.floor((distancia % 86400000) / 3600000)).padStart(2, '0');
+            document.getElementById("minutos").innerText = String(Math.floor((distancia % 3600000) / 60000)).padStart(2, '0');
+            document.getElementById("segundos").innerText = String(Math.floor((distancia % 60000) / 1000)).padStart(2, '0');
+        }, 1000);
+    </script>
+</body>
+</html>
