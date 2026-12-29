@@ -1,137 +1,180 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mis XV Años - Michelle</title>
-  <link href="https://googleapis.com" rel="stylesheet">
-  <style>
-    body {
-      margin: 0;
-      padding: 0;
-      font-family: 'Montserrat', sans-serif;
-      background-color: #fdf6f8;
-      color: #5c4b51;
-      text-align: center;
-    }
-    .contenedor {
-      max-width: 480px;
-      margin: 0 auto;
-      background: #ffffff;
-      box-shadow: 0 4px 20px rgba(216, 155, 173, 0.2);
-      padding-bottom: 40px;
-    }
-    .seccion {
-      padding: 35px 25px;
-      border-bottom: 1px solid #f7e6eb;
-    }
-    h1, h2 {
-      font-family: 'Cormorant Garamond', serif;
-      color: #c87a92;
-      margin: 10px 0;
-    }
-    h1 { font-size: 3em; font-style: italic; }
-    h2 { font-size: 2em; }
-    p { line-height: 1.6; font-size: 0.95em; }
-    .img-invitacion {
-      width: 100%;
-      max-width: 380px;
-      border-radius: 15px;
-      margin: 15px 0;
-    }
-    .contador {
-      display: flex;
-      justify-content: center;
-      gap: 15px;
-      margin: 20px 0;
-    }
-    .caja-tiempo {
-      background: #fae8ee;
-      padding: 12px;
-      border-radius: 10px;
-      min-width: 60px;
-    }
-    .numero {
-      font-size: 1.5em;
-      font-weight: 600;
-      color: #c87a92;
-      display: block;
-    }
-    .etiqueta { font-size: 0.75em; text-transform: uppercase; }
-    .boton {
-      display: inline-block;
-      background-color: #d88aa2;
-      color: white;
-      text-decoration: none;
-      padding: 12px 28px;
-      border-radius: 25px;
-      font-weight: 600;
-      font-size: 0.9em;
-      margin-top: 10px;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis XV Años - Kimberly Michelle</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --palo-rosa: #d8a7b1;
+            --rosa-oscuro: #9e6b76;
+            --fondo-crema: #fdf8f9;
+            --texto: #4a3f42;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: var(--fondo-crema);
+            color: var(--texto);
+            font-family: 'Montserrat', sans-serif;
+            text-align: center;
+            line-height: 1.6;
+        }
+        .contenedor {
+            max-width: 500px;
+            margin: 0 auto;
+            background: #ffffff;
+            min-height: 100vh;
+            box-shadow: 0 0 25px rgba(158, 107, 118, 0.15);
+            padding: 20px 18px 50px;
+        }
+        .foto-seccion {
+            width: 100%;
+            border-radius: 16px;
+            display: block;
+            margin: 12px 0 18px;
+            box-shadow: 0 8px 20px rgba(158, 107, 118, 0.14);
+        }
+        .subtitulo {
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.8rem;
+            color: var(--rosa-oscuro);
+            font-weight: 600;
+            margin-top: 14px;
+        }
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3.6rem;
+            color: var(--rosa-oscuro);
+            font-weight: normal;
+            line-height: 1.1;
+        }
+        .card {
+            background-color: var(--fondo-crema);
+            border: 1px solid rgba(216, 167, 177, 0.45);
+            border-radius: 15px;
+            padding: 20px 16px;
+            margin: 18px 0;
+        }
+        .card h2 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.3rem;
+            color: var(--rosa-oscuro);
+            font-weight: normal;
+            margin-bottom: 6px;
+        }
+        .countdown {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 8px;
+            margin: 14px 0 22px;
+        }
+        .caja {
+            background: #fff;
+            border: 1px solid var(--palo-rosa);
+            border-radius: 10px;
+            padding: 10px 6px;
+        }
+        .num { font-size: 1.35rem; font-weight: 600; color: var(--rosa-oscuro); display: block; }
+        .lbl { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 1px; }
+        .btn {
+            display: inline-block;
+            background-color: var(--rosa-oscuro);
+            color: #fff;
+            text-decoration: none;
+            padding: 11px 24px;
+            border-radius: 30px;
+            font-size: 0.82rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+        .btn-wa { background-color: #25d366; }
+        .spotify-container { margin: 18px 0; border-radius: 12px; overflow: hidden; }
+        .direccion { font-size: 0.88rem; color: #66585c; margin-top: 4px; }
+    </style>
 </head>
 <body>
+    <div class="contenedor">
+        <p class="subtitulo">Mis XV Años</p>
+        <h1>Kimberly Michelle</h1>
 
-<div class="contenedor">
+        <!-- Imagen 1 (portada completa) -->
+        <img src="portada-1.jpg" alt="Kimberly Michelle XV Años" class="foto-seccion" onerror="this.style.display='none'">
 
-  <!-- PORTADA -->
-  <div class="seccion">
-    <p style="letter-spacing: 3px; font-size: 0.8em;">MIS XV AÑOS</p>
-    <h1>Michelle</h1>
-    <p>30 • ENERO • 2027</p>
-    <!-- Cuando subas tu foto, cambia "foto1.png" por el nombre real de tu archivo -->
-    <!-- <img src="foto1.png" class="img-invitacion" alt="Michelle"> -->
-  </div>
+        <!-- Reproductor de Spotify -->
+        <div class="spotify-container">
+            <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/2nMeu6UenVvwUktBCpLMK9?utm_source=generator&theme=0" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
 
-  <!-- MÚSICA (SPOTIFY) -->
-  <div class="seccion">
-    <p>Dale play a mi canción</p>
-    <iframe style="border-radius:12px" src="https://spotify.com" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-  </div>
+        <!-- Padres y padrinos -->
+        <div class="card">
+            <h2>Con la bendición de</h2>
+            <p class="subtitulo">Mis padres</p>
+            <p>Alberto Saavedra Águilar<br>Aracely Ortiz Apodaca</p>
+            <p class="subtitulo">Mis padrinos</p>
+            <p>Ricardo Sánchez Martínez<br>Silvia Sánchez Martínez</p>
+        </div>
 
-  <!-- CUENTA REGRESIVA -->
-  <div class="seccion">
-    <h2>Solo Falta</h2>
-    <div class="contador">
-      <div class="caja-tiempo"><span class="numero" id="dias">00</span><span class="etiqueta">Días</span></div>
-      <div class="caja-tiempo"><span class="numero" id="horas">00</span><span class="etiqueta">Hrs</span></div>
-      <div class="caja-tiempo"><span class="numero" id="minutos">00</span><span class="etiqueta">Min</span></div>
+        <!-- Imagen 2 (calendario + foto) -->
+        <img src="calendario-2.jpg" alt="Sábado 30 de enero de 2027" class="foto-seccion" onerror="this.style.display='none'">
+
+        <!-- Cuenta regresiva -->
+        <p class="subtitulo">Faltan para el gran día</p>
+        <div class="countdown" id="countdown">
+            <div class="caja"><span class="num" id="dias">00</span><span class="lbl">Días</span></div>
+            <div class="caja"><span class="num" id="horas">00</span><span class="lbl">Hrs</span></div>
+            <div class="caja"><span class="num" id="minutos">00</span><span class="lbl">Min</span></div>
+            <div class="caja"><span class="num" id="segundos">00</span><span class="lbl">Seg</span></div>
+        </div>
+
+        <!-- Imagen 3 -->
+        <img src="foto-3.jpg" alt="Kimberly Michelle" class="foto-seccion" onerror="this.style.display='none'">
+
+        <!-- Ceremonia -->
+        <div class="card">
+            <h2>Misa</h2>
+            <p><strong>17:45 hrs</strong></p>
+            <p><strong>Parroquia de la Divina Providencia</strong></p>
+            <p class="direccion">C. la Enramada 278, Benito Juárez,<br>Cdad Nezahualcóyotl, Edo Méx</p>
+            <a href="https://maps.app.goo.gl/9s9iekBupHFoG2Tm6" target="_blank" class="btn">Ver ubicación</a>
+        </div>
+
+        <!-- Recepción -->
+        <div class="card">
+            <h2>Recepción</h2>
+            <p><strong>Salón de Fiestas MIX</strong></p>
+            <p class="direccion">Chalco 112, Maravillas, Cdad. Nezahualcóyotl</p>
+            <a href="https://maps.app.goo.gl/9s9iekBupHFoG2Tm6" target="_blank" class="btn">Ver ubicación</a>
+        </div>
+
+        <!-- Imagen 4 (opcional si prefieres no repetir la tarjeta de eventos) -->
+        <img src="eventos-4.jpg" alt="Detalles del evento" class="foto-seccion" onerror="this.style.display='none'">
+
+        <!-- Confirmación WhatsApp (cambia 5215500000000 por el número real) -->
+        <div class="card">
+            <h2>Confirma asistencia</h2>
+            <p>Tu presencia es mi mejor regalo.</p>
+            <a href="https://wa.me/5215500000000?text=Hola,%20confirmo%20mi%20asistencia%20a%20los%20XV%20a%C3%B1os%20de%20Kimberly%20Michelle" target="_blank" class="btn btn-wa">Confirmar por WhatsApp</a>
+        </div>
     </div>
-  </div>
 
-  <!-- CEREMONIA Y RECEPCIÓN -->
-  <div class="seccion">
-    <h2>Ceremonia Religiosa</h2>
-    <p><strong>Parroquia de la Divina Providencia</strong></p>
-    <a href="https://maps.app.goo.gl/9s9iekBupHFoG2Tm6" target="_blank" class="boton">Ver ubicación</a>
-
-    <h2 style="margin-top: 35px;">Recepción</h2>
-    <p><strong>Salón de Fiestas MIX</strong></p>
-    <a href="https://maps.app.goo.gl/9s9iekBupHFoG2Tm6" target="_blank" class="boton">Ver ubicación</a>
-  </div>
-
-  <!-- CONFIRMACIÓN -->
-  <div class="seccion" style="border: none;">
-    <h2>Confirmación</h2>
-    <p>Tu presencia es mi mejor regalo. Por favor confirma tu asistencia.</p>
-    <!-- Cambia los ceros por tu número de WhatsApp con código de país (ej. 5215512345678) -->
-    <a href="https://wa.me" target="_blank" class="boton">Confirmar por WhatsApp</a>
-  </div>
-
-</div>
-
-<script>
-  const fechaEvento = new Date("Jan 30, 2027 18:00:00").getTime();
-  setInterval(function() {
-    const ahora = new Date().getTime();
-    const distancia = fechaEvento - ahora;
-    document.getElementById("dias").innerText = Math.floor(distancia / (1000 * 60 * 60 * 24));
-    document.getElementById("horas").innerText = Math.floor((distancia % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-    document.getElementById("minutos").innerText = Math.floor((distancia % (1000 * 60 * 60)) / (1000 * 60));
-  }, 1000);
-</script>
-
+    <script>
+        const fechaEvento = new Date("Jan 30, 2027 17:45:00").getTime();
+        const intervalo = setInterval(() => {
+            const distancia = fechaEvento - new Date().getTime();
+            if (distancia < 0) {
+                clearInterval(intervalo);
+                document.getElementById("countdown").innerHTML = "<p><strong>¡Hoy es el gran día!</strong></p>";
+                return;
+            }
+            document.getElementById("dias").innerText = String(Math.floor(distancia / 86400000)).padStart(2, '0');
+            document.getElementById("horas").innerText = String(Math.floor((distancia % 86400000) / 3600000)).padStart(2, '0');
+            document.getElementById("minutos").innerText = String(Math.floor((distancia % 3600000) / 60000)).padStart(2, '0');
+            document.getElementById("segundos").innerText = String(Math.floor((distancia % 60000) / 1000)).padStart(2, '0');
+        }, 1000);
+    </script>
 </body>
 </html>
-
